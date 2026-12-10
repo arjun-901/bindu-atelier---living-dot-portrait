@@ -1,0 +1,8 @@
+{
+  "name": "Bindu Atelier — Living Dot Portrait",
+  "description": "A hand-coded interactive pointillism portrait rendered from thousands of smooth dots with slow, lifelike eye choreography and subtle facial expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
